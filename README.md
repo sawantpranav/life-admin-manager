@@ -4,20 +4,23 @@ A Node.js/Express backend for the Life Admin Manager app with SQLite database.
 
 ## 🚀 Quick Deployment
 
-### Option 1: Railway (Recommended - 5 minutes)
-1. Go to [railway.app](https://railway.app) and create account
-2. Click "New Project" → "Deploy from GitHub repo"
-3. Connect your GitHub repository
+### Option 1: Render (Recommended - 10 minutes)
+1. Go to [render.com](https://render.com) and create account
+2. Click "New +" → "Web Service" → Connect GitHub repo
+3. Select your repository and configure:
+   - **Build Command**: `npm install`
+   - **Start Command**: `npm start`
 4. Set environment variables:
    - `JWT_SECRET`: Your secret key (make it long and random)
-   - `PORT`: 3000
-5. Deploy! Your app gets a `*.up.railway.app` URL with HTTPS
+   - `NODE_ENV`: `production`
+   - `PORT`: `10000`
+5. Deploy! Your app gets a `*.onrender.com` URL with HTTPS
 
-### Option 2: Render (Free tier)
-1. Go to [render.com](https://render.com) and sign up
-2. "New +" → "Web Service" → Connect GitHub repo
-3. Set start command: `npm start`
-4. Add environment variables in dashboard
+### Option 2: Vercel
+1. Go to [vercel.com](https://vercel.com) and sign up
+2. Click "New Project" → "Import GitHub repo"
+3. Vercel auto-detects your Node.js app and deploys
+4. Set environment variables in Vercel dashboard
 5. Deploy automatically
 
 ### Option 3: Local Docker
